@@ -1,0 +1,1 @@
+Uma lista de personagens interessantes e relevantes para a história (poderão faltar personagens que ainda não foram criados e não aparecem no jogo porque ainda não foram criados porque se já tivessem sido criados já estavam no jogo e na wiki).
