@@ -1,1 +1,1 @@
-Welcome to the Pokemon-Mambo wiki!
+Wiki do Pokémon Mambo
